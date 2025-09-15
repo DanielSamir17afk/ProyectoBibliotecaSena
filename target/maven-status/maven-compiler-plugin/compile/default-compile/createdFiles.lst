@@ -1,0 +1,9 @@
+util\JPAUtils.class
+model\Categoria.class
+model\Autor.class
+model\Libro.class
+model\Prestamo.class
+model\Usuario.class
+dao\GenericDAO.class
+controller\MainController.class
+model\Empleado.class
